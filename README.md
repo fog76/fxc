@@ -5,7 +5,7 @@
 ## Author
 - **Name**: Calogiuri Enzo Antonio
 - **Email**: ecalogiuri@gmail.com
-- **Date**: 2025-08-01
+- **Date**: 2025-31-12
 
 ## How it Works
 The compressor uses a context-based statistical model. For every byte, it predicts the next one based on the previous symbol (Order-1). The symbols are then ranked via MTF and encoded using adaptive Golomb-Rice codes.
