@@ -1,0 +1,32 @@
+# --- Lazarus/Free Pascal ---
+# File binari e compilati
+*.exe
+*.o
+*.ppu
+*.ppu
+*.obj
+*.or
+*.res
+*.lrs
+*.compiled
+*.dbg
+*.map
+
+# Cartelle temporanee di Lazarus
+lib/
+backup/
+
+# File di configurazione utente (opzionali da escludere)
+*.lps
+*.session
+*.local
+
+# --- FXC Specific ---
+# Escludi l'eseguibile finale (senza estensione su Linux/macOS)
+fxc
+# Escludi eventuali file compressi di test
+*.x
+
+# --- Altri file di sistema ---
+.DS_Store
+Thumbs.db
